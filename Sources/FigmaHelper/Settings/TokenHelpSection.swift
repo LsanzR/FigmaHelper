@@ -9,7 +9,6 @@ struct TokenHelpSection: View {
                 Text("3. Enable these scopes:")
                 VStack(alignment: .leading, spacing: Metrics.spacingXS) {
                     Text("• `file_content:read`: **required**. Node structure, positions and styles.")
-                    Text("• `file_metadata:read`: file name, last modified date.")
                     Text("• `library_content:read`: published components and styles.")
                 }
                 .padding(.leading, Metrics.spacingL)

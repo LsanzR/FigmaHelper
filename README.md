@@ -54,7 +54,6 @@ open build/FigmaHelper.app
 2. Give it a name and an expiration date.
 3. Enable these scopes:
    - `file_content:read`: **required**. Lets the app read node structure, positions and styles.
-   - `file_metadata:read`: optional. File name, last modified date.
    - `library_content:read`: optional. Published components and styles.
 4. Copy the token straight away, because Figma only shows it once.
 
