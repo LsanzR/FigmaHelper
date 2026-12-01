@@ -38,7 +38,7 @@ Figma Helper does the same from a window:
 There are no prebuilt releases yet, so build it from source:
 
 ```sh
-git clone https://github.com/<your-user>/FigmaHelper.git
+git clone https://github.com/LsanzR/FigmaHelper.git
 cd FigmaHelper
 ./build-app.sh
 open build/FigmaHelper.app
