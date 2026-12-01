@@ -1,0 +1,13 @@
+# SwiftPM / Xcode build output
+.build/
+build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Downloaded Figma JSON (may contain private design data)
+*.figma.json
